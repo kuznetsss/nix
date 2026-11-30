@@ -131,11 +131,11 @@
     "private-part": {
       "flake": false,
       "locked": {
-        "lastModified": 1794689831,
-        "narHash": "sha256-jt7IvSzS/jDPUlJlEUkZx+pBuRToUPCiVlm4p9yzkuo=",
+        "lastModified": 1796068673,
+        "narHash": "sha256-zJEFZWGqk+D8DcLObjS4xPEHk0QjavsYsPTFVa1REyY=",
         "ref": "refs/heads/main",
-        "rev": "2b3a9fd050f55e1ac1d67d3ad88955ac991967b0",
-        "revCount": 21,
+        "rev": "a01d0f047e869899b849febccd4f70b7b56942bd",
+        "revCount": 22,
         "type": "git",
         "url": "ssh://git@github.com/kuznetsss/nix_private.git"
       },
