@@ -13,7 +13,7 @@ home-manager.lib.homeManagerConfiguration {
     {
       home.username = "skuznetsov";
       home.homeDirectory = "/Users/skuznetsov";
-      home.stateVersion = "26.05";
+      home.stateVersion = "26.11";
       nixpkgs.config = {
         allowUnfree = true;
       };

@@ -6,7 +6,7 @@ forEachSystem (
   system:
   let
     pkgs = nixpkgs.legacyPackages.${system};
-    # nixos-rebuild must match the hosts' release (nixos-26.05), not unstable.
+    # nixos-rebuild must match the hosts' release (nixos-26.11), not unstable.
     # Unstable's nixos-rebuild-ng passes `systemd-run --output=cat`, which the
     # hosts' systemd 260 doesn't support, so the switch step fails. Its re-exec
     # into the target's own nixos-rebuild can't save us either: from darwin it

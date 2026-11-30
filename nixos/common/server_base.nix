@@ -46,7 +46,7 @@ in
 
     time.timeZone = lib.mkDefault "Europe/London";
     i18n.defaultLocale = "en_US.UTF-8";
-    services.journald.extraConfig = "SystemMaxUse=2G";
+    services.journald.settings.Journal.SystemMaxUse = "2G";
 
     networking = {
       useNetworkd = true;
@@ -150,6 +150,6 @@ in
       useRoutingFeatures = "server";
     };
 
-    system.stateVersion = "26.05";
+    system.stateVersion = "26.11";
   };
 }
